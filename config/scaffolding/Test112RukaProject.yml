@@ -8,6 +8,12 @@ packages:
   gitUsername: rupjyotiibm
   gitBranch: main
 - name: DADA_GlobalVariable1
+  version: "1.0"
+  gitServerName: SIQAGitHubTest
+  gitUrl: https://github.com/manoj-jannu-IBM
+  gitUsername: manoj-jannu-IBM
+  gitBranch: main
+- name: DADA_RefDataDocTypeTests
   gitServerName: SIQAGitHubTest
   gitUrl: https://github.com/manoj-jannu-IBM
   gitUsername: manoj-jannu-IBM
@@ -18,6 +24,8 @@ services:
   - name: Test112RukaProject
     version: "1.0"
   - name: DADA_GlobalVariable1
+    version: "1.0"
+  - name: DADA_RefDataDocTypeTests
     version: "1.0"
 - serviceName: pub.date:getCurrentDate
   packages:
