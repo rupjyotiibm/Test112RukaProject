@@ -7,3 +7,19 @@ packages:
   gitUrl: https://github.com/rupjyotiibm
   gitUsername: rupjyotiibm
   gitBranch: main
+- name: DADA_GlobalVariable1
+  gitServerName: SIQAGitHubTest
+  gitUrl: https://github.com/manoj-jannu-IBM
+  gitUsername: manoj-jannu-IBM
+  gitBranch: main
+services:
+- serviceName: project.test112ruka.integrations:SimpleDAF
+  packages:
+  - name: Test112RukaProject
+    version: "1.0"
+  - name: DADA_GlobalVariable1
+    version: "1.0"
+- serviceName: pub.date:getCurrentDate
+  packages:
+  - name: WmPublic
+    version: 11.1.0.0.2110
