@@ -1,0 +1,9 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: Test112RukaProject
+  gitServerName: rukaGitHub
+  gitUrl: https://github.com/rupjyotiibm
+  gitUsername: rupjyotiibm
+  gitBranch: main
