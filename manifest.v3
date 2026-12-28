@@ -11,17 +11,18 @@
   <record name="requires" javaclass="com.wm.util.Values">
     <value name="DADA_GlobalVariable1">1.0</value>
     <value name="DADA_RefDataDocTypeTests">1.0</value>
+    <value name="WmSalesforceProvider">10.7.0.0.71</value>
   </record>
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">8</value>
+  <value name="build">9</value>
   <null name="description"/>
   <value name="created_date">27-12-2027 19:41:17 GMT</value>
   <null name="extendedProperties"/>
   <null name="target_server_version"/>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-12-28T02:22:27.57673827Z</value>
+  <value name="lastUpdated">2026-12-28T02:22:44.690914824Z</value>
   <value name="wmProjectId">fl70c91e9e2b143ba5b24146</value>
   <value name="creator">Rup Kaur</value>
 </Values>
